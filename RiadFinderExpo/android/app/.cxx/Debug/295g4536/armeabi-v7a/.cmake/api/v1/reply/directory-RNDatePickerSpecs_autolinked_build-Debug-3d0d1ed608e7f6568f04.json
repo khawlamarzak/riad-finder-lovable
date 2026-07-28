@@ -1,0 +1,14 @@
+{
+	"backtraceGraph" : 
+	{
+		"commands" : [],
+		"files" : [],
+		"nodes" : []
+	},
+	"installers" : [],
+	"paths" : 
+	{
+		"build" : "RNDatePickerSpecs_autolinked_build",
+		"source" : "/home/khawla/Desktop/study/workspace/PFA/RiadFinder/node_modules/react-native-date-picker/android/build/generated/source/codegen/jni"
+	}
+}

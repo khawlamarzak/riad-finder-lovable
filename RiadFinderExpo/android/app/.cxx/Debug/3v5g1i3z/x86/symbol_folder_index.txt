@@ -1,0 +1,1 @@
+/home/khawla/RiadFinder/android/app/build/intermediates/cxx/Debug/3v5g1i3z/obj/x86

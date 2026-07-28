@@ -1,0 +1,42 @@
+# Learn more https://docs.github.com/en/get-started/getting-started-with-git/ignoring-files
+
+# dependencies
+RiadFinderExpo/node_modules/
+riadfinder-backend/node_modules/
+RiadFinderExpo/.idea/
+
+# dependencies
+RiadFinderExpo/R
+# Expo
+RiadFinderExpo/.expo/
+RiadFinderExpo/dist/
+RiadFinderExpo/web-build/
+
+# Native
+RiadFinderExpo/.kotlin/
+RiadFinderExpo/*.orig.*
+RiadFinderExpo/*.jks
+RiadFinderExpo/*.p8
+RiadFinderExpo/*.p12
+RiadFinderExpo/*.key
+RiadFinderExpo/*.mobileprovision
+
+# Metro
+RiadFinderExpo/.metro-health-check*
+
+# debug
+RiadFinderExpo/npm-debug.*
+RiadFinderExpo/yarn-debug.*
+RiadFinderExpo/yarn-error.*
+
+# macOS
+RiadFinderExpo/.DS_Store
+RiadFinderExpo/*.pem
+
+# local env files
+RiadFinderExpo/.env*.local
+
+# typescript
+RiadFinderExpo/*.tsbuildinfo
+
+RiadFinderExpo/app-example

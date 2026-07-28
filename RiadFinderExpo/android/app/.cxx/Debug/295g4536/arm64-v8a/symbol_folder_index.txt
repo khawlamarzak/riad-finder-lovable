@@ -1,0 +1,1 @@
+/home/khawla/Desktop/study/workspace/PFA/RiadFinder/android/app/build/intermediates/cxx/Debug/295g4536/obj/arm64-v8a
